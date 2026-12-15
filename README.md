@@ -24,7 +24,7 @@ The rockspec ships in this repo, so clone and build from the checkout:
 ```sh
 git clone https://github.com/visorcraft/MongrelDB-Lua.git
 cd MongrelDB-Lua
-luarocks make mongreldb-0.69.2-1.rockspec
+luarocks make mongreldb-0.69.3-1.rockspec
 ```
 
 ## Requirements
