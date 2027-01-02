@@ -1,9 +1,9 @@
 package = "mongreldb"
-version = "0.72.0-1"
+version = "0.72.2-1"
 
 source = {
   url = "git://github.com/visorcraft/MongrelDB-Lua.git",
-  tag = "v0.72.0",
+  tag = "v0.72.2",
 }
 
 description = {
